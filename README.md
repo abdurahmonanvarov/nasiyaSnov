@@ -8,7 +8,7 @@
    npm install
    copy .env.example .env     (Mac/Linux: cp .env.example .env)
    ```
-4. `.env` faylini ochib `BOT_TOKEN=` ga tokenni yozing.
+4. `.env` faylini ochib `BOT_TOKEN=` ga tokenni, `DATABASE_URL=` ga Neon'dan olingan manzilni yozing.
 5. `npm start`
 
 ## Qanday ishlaydi
@@ -27,4 +27,5 @@ ko'rsatadi (⚙️ Sozlamalarda ham bor). Ulanmagan mijozlar uchun admin'ga 09:0
 
 ## Doimiy ishlashi uchun
 VPS/serverda: `npm i -g pm2 && pm2 start src/index.js --name nasiya-bot && pm2 save`
-Ma'lumotlar `data/nasiya.db` faylida saqlanadi (shu faylni zaxiralab turing).
+Ma'lumotlar PostgreSQL (Neon) da saqlanadi, Render qayta ishga tushsa ham yo'qolmaydi.
+Render'da: Environment bo'limiga BOT_TOKEN va DATABASE_URL ni qo'shing.
